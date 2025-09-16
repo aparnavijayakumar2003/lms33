@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student <Details></Details></title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f4f4f9;
+    }
+    header, footer {
+      background-color: #4e4c4c;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    section {
+      margin: 20px 0;
+      padding: 15px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #333;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background-color: #f78a05;
+      color: white;
+    }
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+    form label {
+      display: block;
+      margin: 8px 0 4px;
+    }
+    .form-group {
+      margin-bottom: 12px;
+    }
+    .checkboxes label {
+      display: inline-block;
+      margin-right: 12px;
+    }
+    button {
+      background: #100482;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background:  #100482;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Student Portal</h1>
+  </header>
+
+  <!-- Student Table Section -->
+  <section>
+    <h2>Student Information</h2>
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Grade</th>
+        <th>Age</th>
+      </tr>
+      <tr>
+        <td>Aparna</td>
+        <td>A</td>
+        <td>20</td>
+      </tr>
+      <tr>
+        <td>Geethu</td>
+        <td>B+</td>
+        <td>21</td>
+      </tr>
+      <tr>
+        <td>Arathy</td>
+        <td>A+</td>
+        <td>19</td>
+      </tr>
+      <tr>
+        <td>Sree</td>
+        <td>C</td>
+        <td>22</td>
+      </tr>
+      <tr>
+        <td>Amaly</td>
+        <td>A+</td>
+        <td>20</td>
+      </tr>
+      <tr>
+        <td>Aswathy</td>
+        <td>B</td>
+        <td>19</td>
+      </tr>
+    </table>
+  </section>
+
+  
+  <section>
+    <h2>Courses</h2>
+    <form>
+      <div class="form-group">
+        <label for="course">Choose Course:</label>
+        <select id="course" name="course">
+          <option value="mm">Malayalam</option>
+          <option value="math">Mathematics</option>
+          <option value="phy">Physics</option>
+          <option value="eng">English</option>
+        </select>
+      </div>
+      <h2>Hobbies</h2>
+
+      <div class="form-group checkboxes">
+       
+        <label><input type="checkbox" name="hobby" value="reading"> Reading</label>
+        <label><input type="checkbox" name="hobby" value="traveling"> Traveling</label>
+        <label><input type="checkbox" name="hobby" value="painting"> Painting</label>
+      </div>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Student Portal</p>
+  </footer>
+
+</body>
+</html>
